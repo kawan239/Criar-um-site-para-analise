@@ -1,14 +1,32 @@
-body{
-    color: rgb(32, 28, 28);
-background-color: rgb(88, 86, 84);
-
-}
-h1{
-    color: rgb(55, 63, 61);
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-strong {
-    color: rgb(167, 106, 78);
+#img{
+width:50%;
 }
+.header{
+    background:rgb(216, 180, 127) ;
+}
+.main{
+    background: rgb(216, 180, 127);
 
+}
+.main2{
+    background: rgb(216, 180, 127);
+}
+#img2{
+width:50%;
+}
+#body{
+    background:rgb(216, 180, 127) ;
+}
+#header{
+    background:rgb(216, 180, 127) ;
 
+}
+#esse{
+    background:rgb(216, 180, 127) ;
+}
