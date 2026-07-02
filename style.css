@@ -7,7 +7,7 @@
 #img{
 width:50%;
 }
-.header{
+header{
     background:rgb(216, 180, 127) ;
 }
 .main{
@@ -20,13 +20,8 @@ width:50%;
 #img2{
 width:50%;
 }
-#body{
-    background:rgb(216, 180, 127) ;
-}
-#header{
-    background:rgb(216, 180, 127) ;
 
-}
+
 #esse{
     background:rgb(216, 180, 127) ;
 }
