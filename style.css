@@ -2,6 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    background: rgb(216, 180, 127);
 }
 
 #img{
@@ -20,8 +21,6 @@ header{
 #img2{
 width:50%;
 }
-
-
 #esse{
     background:rgb(216, 180, 127) ;
 }
